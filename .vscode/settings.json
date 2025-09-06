@@ -1,0 +1,5 @@
+{
+    "explorer.excludeGitIgnore": false,
+    "git.allowForcePush": false,
+    "git.alwaysSignOff": false
+}
